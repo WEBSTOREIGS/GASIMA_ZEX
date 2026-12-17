@@ -4,11 +4,11 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "http://alfa-store-officialsnodee.alfamarket2.my.id:3079/"
+      "destination": "http://alfa-store-officialsnodee.alfamarket2.my.id:3135/"
     },
     {
       "source": "/:path*",
-      "destination": "http://alfa-store-officialsnodee.alfamarket2.my.id:3079/:path*"
+      "destination": "http://alfa-store-officialsnodee.alfamarket2.my.id:3135/:path*"
     }
   ]
 }
